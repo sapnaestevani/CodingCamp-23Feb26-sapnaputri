@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Company Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">MyCompany</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#profile">Our Profile</a></li>
+      <li><a href="#contact">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero fade-in">
+    <h1>Hi, <span id="username">Name</span></h1>
+    <p>Welcome to our professional company profile website</p>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="profile" class="section fade-in">
+    <h2>Our Profile</h2>
+
+    <div class="banner"></div>
+
+    <div class="profile-content">
+      <div>
+        <h3>About the Company</h3>
+        <p>
+          We are a modern technology company providing innovative and scalable digital solutions.
+        </p>
+
+        <h3>Vision</h3>
+        <p>
+          To be a trusted global digital solution provider.
+        </p>
+
+        <h3>Mission</h3>
+        <ul>
+          <li>Deliver high quality software</li>
+          <li>Support business growth</li>
+          <li>Encourage innovation</li>
+        </ul>
+      </div>
+
+      <div class="hq">
+        <div class="circle">Jakarta</div>
+        <div class="circle">Bandung</div>
+        <div class="circle">Surabaya</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE US -->
+  <section id="contact" class="section fade-in">
+    <h2>Message Us</h2>
+
+    <div class="contact-container">
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <div id="result" class="result-box"></div>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
